@@ -1,4 +1,4 @@
-# Supplementary SageMath code for non-diagonalizable vertex-transitive arc-transitive digraphs
+# Supplementary SageMath code for non-diagonalizable vertex-primitive arc-transitive digraphs
 
 First, load the contents (functions) in the file code.sage. Then, run the following in your sage prompt.
 
